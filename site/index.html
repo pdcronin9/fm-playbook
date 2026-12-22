@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM Playbook</title>
+<meta name="description" content="A searchable, offline reference for UK facilities managers: legislation, guidance, compliance checks and leases, with Scotland differences.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="FM Playbook">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand">
+      <div>
+        <h1>Facilities Knowledge Playbook</h1>
+        <div class="stamp">UK · England &amp; Scotland · 142 entries · checked 16 Dec 2026</div>
+      </div>
+      <button type="button" class="theme" id="themeBtn" aria-label="Switch colour theme"><span id="themeIcon" aria-hidden="true">&#9790;</span><span id="themeLabel">Dark</span></button>
+    </div>
+    <form class="search" id="searchForm" role="search">
+      <label for="q" class="sr">Search all topics</label>
+      <input id="q" type="search" placeholder="Search, e.g. RIDDOR, fire doors, drinking water" autocomplete="off">
+      <button type="button" id="clearBtn" hidden>Clear</button>
+    </form>
+  </div>
+</header>
+<div class="shell"><nav id="tabs" aria-label="Topics"></nav>
+<main id="main"></main></div>
+<div class="dock" id="dock" role="navigation" aria-label="App">
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="#updates" data-v="updates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h11v14H7a2 2 0 0 1-2-2zM16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 12.5h5M8 16h3"/></svg>Updates</a>
+  <button type="button" id="findBtn" data-v="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Search</button>
+  <a href="#topics" data-v="topics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Topics</a>
+  <a href="#saved" data-v="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20z"/></svg>Saved</a>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<footer>
+  <p><strong>Every entry lists its sources.</strong> Points come from legislation, government and regulator guidance (HSE, GOV.UK, gov.scot), British Standards, or recognised industry bodies (RICS, FPA, BAFE, FIA). Where something is industry practice rather than law, the entry says so and names the body it comes from.</p>
+  <p>This hub summarises UK law and guidance for facilities managers and points to the official source for each item. It isn't legal advice. Before you rely on anything, open the linked source and check it applies to your building.</p>
+  <p>Legislation links go to legislation.gov.uk, which shows the latest revised version. If a page shows a "changes not yet applied" banner, recent amendments may not be in the text yet.</p>
+</footer>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

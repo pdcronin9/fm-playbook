@@ -1,0 +1,753 @@
+{
+ "checkedAt": "2026-12-22T21:43:25.655Z",
+ "sources": [
+  {
+   "name": "GOV.UK",
+   "ok": true,
+   "at": "2026-12-22T21:43:25.655Z"
+  },
+  {
+   "name": "HSE",
+   "ok": true,
+   "at": "2026-12-22T21:43:25.655Z"
+  },
+  {
+   "name": "legislation.gov.uk",
+   "ok": true,
+   "at": "2026-12-22T21:43:25.655Z"
+  }
+ ],
+ "items": [
+  {
+   "title": "Lancashire County Council fined after tipper truck overturns and kills driver",
+   "summary": "Lancashire County Council fined £120,000 after a tipper truck driver suffered fatal injuries Workplace transport remains one of the leading causes of fatal injuries at work Lancashire County Council pleaded guilty to breaching Sections 2(1) and 3(1) of the…",
+   "url": "https://press.hse.gov.uk/2026/12/22/lancashire-county-council-fined-after-tipper-truck-overturns-and-kills-driver/",
+   "date": "2026-12-22T15:09:37.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Building Regulations dutyholder regime: research findings",
+   "summary": "Research exploring how Building Regulations dutyholder and competence requirements are understood and applied in practice.",
+   "url": "https://www.gov.uk/government/publications/building-regulations-dutyholder-regime-research-findings",
+   "date": "2026-12-22T12:00:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "Farming company fined after 19-year-old suffers broken back in tractor overturn",
+   "summary": "Young farm worker suffered a broken back when the tractor and slurry tanker he was driving overturned on a steep field. Employer had failed to assess the risks of working on steep fields and put suitable control measures in place. Worker was not taken for…",
+   "url": "https://press.hse.gov.uk/2026/12/18/farming-company-fined-after-19-year-old-suffers-broken-back-in-tractor-overturn/",
+   "date": "2026-12-18T15:00:39.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Business rates: information letters",
+   "summary": "These letters provide information about business rates issued by Ministry of Housing, Communities and Local Government. Only applies to England.",
+   "url": "https://www.gov.uk/government/collections/business-rates-information-letters",
+   "date": "2026-12-18T14:02:24.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "property"
+   ]
+  },
+  {
+   "title": "10/2026: Budget 2026 – regulations and guidance update",
+   "summary": "Business rates information letters are issued by the Ministry of Housing, Communities and Local Government at regular intervals throughout the year.",
+   "url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update",
+   "date": "2026-12-18T14:02:17.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "property"
+   ]
+  },
+  {
+   "title": "Have your say on the future of Part K of the building regulations",
+   "summary": "Help inform the Building Safety Regulator's review of Part K and Approved Document K by sharing evidence, research and experience.",
+   "url": "https://www.gov.uk/government/news/have-your-say-on-the-future-of-part-k-of-the-building-regulations",
+   "date": "2026-12-18T10:24:21.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "Business rates: Pubs and live music venues relief - local authority guidance",
+   "summary": "This guidance is intended to support local authorities in administering the pubs and live music venues business rates relief.",
+   "url": "https://www.gov.uk/guidance/business-rates-pubs-and-live-music-venues-relief-local-authority-guidance",
+   "date": "2026-12-18T09:49:49.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "property"
+   ]
+  },
+  {
+   "title": "Business Rates Relief: 2026 Supporting Small Business Relief, local authority guidance",
+   "summary": "This guidance is intended to support local authorities in administering the 2026 Supporting Small Business Relief scheme (2026 SSBR) for the years 2026/27 to 2028/29.",
+   "url": "https://www.gov.uk/government/publications/business-rates-relief-2026-supporting-small-business-relief-local-authority-guidance",
+   "date": "2026-12-18T09:49:04.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "property"
+   ]
+  },
+  {
+   "title": "Stronger emergency preparedness to improve building safety",
+   "summary": "Continued progress made to improve building safety, as the government confirms eight further Grenfell Tower Inquiry recommendations completed.",
+   "url": "https://www.gov.uk/government/news/stronger-emergency-preparedness-to-improve-building-safety",
+   "date": "2026-12-17T16:20:36.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "Heat networks regulation: technical standards",
+   "summary": "We are introducing regulatory technical requirements and a Heat Network Technical Assurance Scheme (HNTAS) to help heat network operators demonstrate compliance.",
+   "url": "https://www.gov.uk/government/publications/heat-networks-regulation-technical-standards",
+   "date": "2026-12-16T16:28:14.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Reforms to the Energy Performance of Buildings regime",
+   "summary": "Consultation on changes to Energy Performance Certificates (EPCs), Display Energy Certificates (DECs), and air conditioning inspection reports (ACIRs).",
+   "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+   "date": "2026-12-16T16:00:01.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "electrical-gas",
+    "environment"
+   ]
+  },
+  {
+   "title": "Heat network technical standards",
+   "summary": "We're seeking views on introducing technical standards regulations to the heat network sector.",
+   "url": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+   "date": "2026-12-16T16:00:01.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Heat Network Technical Assurance Scheme (HNTAS): technical feedback process (closed)",
+   "summary": "The process to seek feedback on the contents of the draft HNTAS Code documents, the Heat Network Technical Standard (TS1) and the Metering and Monitoring Standard (MMS) has now closed.",
+   "url": "https://www.gov.uk/government/publications/heat-network-technical-assurance-scheme-hntas-technical-feedback-process",
+   "date": "2026-12-16T16:00:01.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Terrorism (Protection of Premises) Act 2025",
+   "summary": "These documents relate to the Terrorism (Protection of Premises) Bill ('Martyn's Law') which received Royal Assent on 3 April 2025.",
+   "url": "https://www.gov.uk/government/collections/terrorism-protection-of-premises-act-2025",
+   "date": "2026-12-15T14:12:29.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law: now is the time to prepare",
+   "summary": "Laura Gibb, the SIA's Executive Director for Martyn's Law, updates on how premises and events should get ready for the new legislation.",
+   "url": "https://www.gov.uk/government/news/martyns-law-now-is-the-time-to-prepare",
+   "date": "2026-12-15T09:11:25.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "SIA encourages premises and events to get ready for Martyn's Law",
+   "summary": "New step-by-step guide to preparing for Martyn's Law published alongside final guidance on regulatory approach.",
+   "url": "https://www.gov.uk/government/news/sia-encourages-premises-and-events-to-get-ready-for-martyns-law",
+   "date": "2026-12-15T09:10:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law and the SIA's role as regulator",
+   "summary": "Learn about the SIA's new regulatory role.",
+   "url": "https://www.gov.uk/government/collections/martyns-law-and-the-sias-role-as-regulator",
+   "date": "2026-12-15T09:08:02.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law: draft section 12 statutory guidance",
+   "summary": "The SIA is consulting on a draft of our 'section 12' guidance, which sets out how we propose to exercise our functions as the Martyn's Law regulator.",
+   "url": "https://www.gov.uk/government/consultations/martyns-law-draft-section-12-statutory-guidance",
+   "date": "2026-12-15T09:05:10.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Terrorism (Protection of Premises) Act 2025 section 12 guidance",
+   "summary": "Sets out how the SIA will exercise its functions as regulator for the Terrorism (Protection of Premises) Act 2025, also known as Martyn's Law.",
+   "url": "https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance",
+   "date": "2026-12-15T09:00:15.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Terrorism (Protection of Premises) Act 2025: non-compliance penalties",
+   "summary": "Statement on qualifying worldwide revenue for the purpose of setting the amount of a non-compliance penalty.",
+   "url": "https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-non-compliance-penalties",
+   "date": "2026-12-14T15:59:48.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Solar company fined after apprentice ‘robbed of his future’ following devastating fall",
+   "summary": "Ross Duffy, from Kilmarnock, fell about 20 feet while installing solar panels on roof in North Yorkshire. The 21-year-old’s mum Theresa says he was the ‘life and soul’ as she tells of impact of his injuries. Ember Energy Ltd failed to protect Ross as he…",
+   "url": "https://press.hse.gov.uk/2026/12/10/solar-company-fined-after-apprentice-robbed-of-his-future-following-devastating-fall/",
+   "date": "2026-12-10T10:34:23.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Construction company fined after worker falls through fragile roof",
+   "summary": "Carpenter fell through roof panel of shed in Torrington in Devon The man suffered fractures to his ribs, hand, wrist and skull as well as a bleed on the brain Falls from height remain one of the leading causes of workplace injury A Devon based construction…",
+   "url": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/",
+   "date": "2026-12-09T12:36:10.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Tata Steel UK Limited fined £750,000 after workers exposed to toxic blast furnace gas at Port Talbot",
+   "summary": "Fifteen people were exposed to blast furnace gas containing up to 25% carbon monoxide. Two people with the highest exposures, of up to 1,800 parts per million, suffered ill health. HSE found the company failed to carry out a risk assessment when the emergency…",
+   "url": "https://press.hse.gov.uk/2026/12/08/tata-steel-uk-limited-fined-750000-after-workers-exposed-to-toxic-blast-furnace-gas-at-port-talbot/",
+   "date": "2026-12-08T16:10:36.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "“My job was my passion”: Morgan Motor Company fined after young coach builder’s cancer diagnosis",
+   "summary": "HSE investigation launched after young worker develops rare cancer found sports car maker failed to control the risks from wood dust Inspectors found Morgan Motors did not assess the risks from wood dust, train employees or properly supervise and monitor dust…",
+   "url": "https://press.hse.gov.uk/2026/12/08/my-job-was-my-passion-morgan-motor-company-fined-after-young-coach-builders-cancer-diagnosis/",
+   "date": "2026-12-08T15:55:48.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "HSE publishes final Opinion on restricting PFAS in firefighting foams",
+   "summary": "HSE’s final Opinion proposes restricting the use and market of firefighting foams that contain PFAS (per- and polyfluoroalkyl substances) Transition periods would differ by sector. Sectors with longer transition periods would need to manage risks from use and…",
+   "url": "https://press.hse.gov.uk/2026/12/08/hse-publishes-final-opinion-on-restricting-pfas-in-firefighting-foams/",
+   "date": "2026-12-08T10:28:34.000Z",
+   "source": "HSE",
+   "kind": "News",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Asbestos: information for the public, toxicology and incident management",
+   "summary": "Information on asbestos, for use in responding to chemical incidents.",
+   "url": "https://www.gov.uk/government/publications/asbestos-information-for-the-public-toxicology-and-incident-management",
+   "date": "2026-12-04T09:57:43.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "asbestos"
+   ]
+  },
+  {
+   "title": "Asbestos",
+   "summary": "Where asbestos is found, its health effects and what to do if you’re exposed to it.",
+   "url": "https://www.gov.uk/chemical-risks-to-human-health/asbestos",
+   "date": "2026-12-04T09:30:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "asbestos"
+   ]
+  },
+  {
+   "title": "Assurance of sustainability reporting",
+   "summary": "This consultation seeks views on the government's proposal for greater regulatory oversight of third-party assurance services for sustainability-related financial disclosures.",
+   "url": "https://www.gov.uk/government/consultations/assurance-of-sustainability-reporting",
+   "date": "2026-11-27T09:37:57.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Energy Savings Opportunity Scheme (Phase 3): interim evaluation",
+   "summary": "An evaluation into the operation and impact of Phase 3 of the Energy Savings Opportunity Scheme (ESOS).",
+   "url": "https://www.gov.uk/government/publications/energy-savings-opportunity-scheme-phase-3-interim-evaluation",
+   "date": "2026-11-26T09:30:37.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "UK Sustainability Reporting Standards",
+   "summary": "Information on the UK government’s framework to create UK Sustainability Reporting Standards (UK SRS) by assessing and endorsing the global corporate reporting baseline of IFRS Sustainability Disclosure Standards.",
+   "url": "https://www.gov.uk/guidance/uk-sustainability-reporting-standards",
+   "date": "2026-11-19T09:30:08.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Framework for developing UK Sustainability Reporting Standards",
+   "summary": "Information on the UK government’s assessment of the global baseline of International Financial Reporting Standards (IFRS) Sustainability Disclosure Standards to create UK Sustainability Reporting Standards.",
+   "url": "https://www.gov.uk/government/publications/framework-for-developing-uk-sustainability-reporting-standards",
+   "date": "2026-11-19T09:30:08.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Martyn's Law: enhanced tier template",
+   "summary": "This template will help you plan and document your approach to compliance with Martyn's Law.",
+   "url": "https://www.gov.uk/government/publications/martyns-law-enhanced-tier-template",
+   "date": "2026-11-10T13:14:53.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law: standard tier planning tool",
+   "summary": "This tool will help you plan your approach to compliance with Martyn's Law.",
+   "url": "https://www.gov.uk/government/publications/martyns-law-standard-tier-planning-tool",
+   "date": "2026-11-10T11:18:32.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law: working together to prepare",
+   "summary": "Laura Gibb, the SIA's Executive Director for Martyn's Law, updates on how the SIA is working with premises and events and on new resources.",
+   "url": "https://www.gov.uk/government/news/martyns-law-working-together-to-prepare",
+   "date": "2026-11-09T12:21:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "New tools to support preparation for Martyn's Law",
+   "summary": "SIA urges those in scope of Martyn's Law to start to prepare.",
+   "url": "https://www.gov.uk/government/news/new-tools-to-support-preparation-for-martyns-law",
+   "date": "2026-11-09T12:18:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Air conditioning inspections for buildings",
+   "summary": "Guidance for people who manage air conditioning systems.",
+   "url": "https://www.gov.uk/government/publications/air-conditioning-inspections-for-buildings",
+   "date": "2026-11-05T12:36:18.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "electrical-gas"
+   ]
+  },
+  {
+   "title": "The Control of Asbestos (Amendment etc.) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/1153",
+   "date": "2026-11-03T15:18:35.369Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "asbestos"
+   ]
+  },
+  {
+   "title": "The Energy Performance of Buildings (Scotland) Amendment Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/ssi/2026/322",
+   "date": "2026-10-30T14:29:42.524Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "environment"
+   ],
+   "scotland": true
+  },
+  {
+   "title": "Outcome of SIA inspections and SIA planning for Martyn's Law",
+   "summary": "SIA response to a Freedom of Information (FOI) request for details of previous SIA inspection activity and plans for the future regulation of Martyn’s Law.",
+   "url": "https://www.gov.uk/government/publications/outcome-of-sia-inspections-and-sia-planning-for-martyns-law",
+   "date": "2026-09-17T16:35:45.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Martyn's Law: scope, support and what's next",
+   "summary": "Laura Gibb, the SIA's Executive Director for Martyn's Law, updates on the help the SIA will be offering, and some of our preparations on notifications.",
+   "url": "https://www.gov.uk/government/news/martyns-law-scope-support-and-whats-next",
+   "date": "2026-09-11T08:53:00.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "The Terrorism (Protection of Premises) (Principal Use of Premises) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/1005",
+   "date": "2026-09-10T14:33:38.294Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Amendments to Approved Documents L (Energy and greenhouse gas emissions) and F (Ventilation), Circular 04/2026",
+   "summary": "Circular announcing revisions to Approved Documents L and F to correct minor errors.",
+   "url": "https://www.gov.uk/government/publications/amendments-to-approved-documents-l-energy-and-greenhouse-gas-emissions-and-f-ventilation-circular-042026",
+   "date": "2026-09-08T11:00:02.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "Energy savings opportunity scheme (ESOS): find out if you qualify and how to comply",
+   "summary": "Find out if you qualify for the energy savings opportunity scheme (ESOS) and how to meet the requirements to make your business more energy efficient.",
+   "url": "https://www.gov.uk/guidance/energy-savings-opportunity-scheme-esos",
+   "date": "2026-09-02T10:18:49.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Documentation for business waste at takeback points: RPS 283",
+   "summary": "Environment Agency regulatory position on completing waste transfer and consignment notes when business waste is deposited at a takeback point.",
+   "url": "https://www.gov.uk/government/publications/documentation-for-business-waste-at-takeback-points-rps-283",
+   "date": "2026-08-25T14:55:47.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "soft-fm"
+   ]
+  },
+  {
+   "title": "Digital Waste Tracking (DWT) – Collections of Waste",
+   "summary": "DEFRA's Digital Waste Tracking (DWT) – Collections of Waste alpha assessment report",
+   "url": "https://www.gov.uk/service-standard-reports/digital-waste-tracking-dwt-collections-of-waste",
+   "date": "2026-08-04T14:56:13.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "soft-fm"
+   ]
+  },
+  {
+   "title": "Comply with the Energy Savings Opportunity Scheme (ESOS) phase 3",
+   "summary": "Qualification, compliance and notification requirements for ESOS phase 3.",
+   "url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-3",
+   "date": "2026-07-30T14:39:47.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Comply with the Energy Savings Opportunity Scheme (ESOS) phase 4",
+   "summary": "Qualification, compliance and notification requirements for ESOS phase 4.",
+   "url": "https://www.gov.uk/government/publications/comply-with-the-energy-savings-opportunity-scheme-esos-phase-4",
+   "date": "2026-07-30T14:31:00.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "environment"
+   ]
+  },
+  {
+   "title": "Health and safety",
+   "summary": "Advice on legal responsibilities for managing and maintaining the school estate and ensuring school buildings and land are compliant with statutory and regulatory standards.",
+   "url": "https://www.gov.uk/guidance/good-estate-management-for-schools/health-and-safety",
+   "date": "2026-07-20T13:24:33.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "The Digital Waste Tracking (Scotland) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/ssi/2026/145",
+   "date": "2026-07-17T00:00:00.000Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "soft-fm"
+   ],
+   "scotland": true
+  },
+  {
+   "title": "The Terrorism (Protection of Premises) (Notification Requirements) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/793",
+   "date": "2026-07-14T11:19:48.199Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "The Digital Waste Tracking (England) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/729",
+   "date": "2026-07-02T11:19:29.424Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "soft-fm"
+   ]
+  },
+  {
+   "title": "The Housing Health and Safety Rating System (England) (Amendment) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/571",
+   "date": "2026-06-17T00:00:00.000Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "The Housing Health and Safety Rating System (England) (Amendment) (No. 2) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/629",
+   "date": "2026-06-16T05:54:02.327Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "The Terrorism (Protection of Premises) Act 2025 (Commencement No. 2) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/622",
+   "date": "2026-06-10T15:25:30.115Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "Applying for quota to produce or import F gas",
+   "summary": "How and when you can apply for fluorinated gas (F gas) quota in Great Britain.",
+   "url": "https://www.gov.uk/guidance/applying-for-quota-to-produce-or-import-f-gas",
+   "date": "2026-06-03T13:12:04.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "electrical-gas"
+   ]
+  },
+  {
+   "title": "Fluorinated greenhouse gases and ozone-depleting substances charging scheme",
+   "summary": "The charges you must pay the Environment Agency for fluorinated greenhouse gases (F gas) and ozone-depleting substances activities from 1 April 2025.",
+   "url": "https://www.gov.uk/government/publications/fluorinated-greenhouse-gases-and-ozone-depleting-substances-charging-scheme",
+   "date": "2026-05-19T14:15:48.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "electrical-gas"
+   ]
+  },
+  {
+   "title": "The Building Safety (Responsible Actors Scheme and Prohibitions) (Amendment) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/509",
+   "date": "2026-05-15T02:05:20.062Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "Waste batteries: treat, recycle and export",
+   "summary": "Apply for approval as a facility to treat, recycle or export waste batteries for treatment and recycling and the rules you must follow.",
+   "url": "https://www.gov.uk/guidance/waste-batteries-treat-recycle-and-export",
+   "date": "2026-05-11T14:33:21.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "fire-safety"
+   ]
+  },
+  {
+   "title": "The Chemicals (Health and Safety) (Amendment, Consequential and Transitional Provision) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/484",
+   "date": "2026-05-05T02:04:07.015Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "The Building Regulations etc. (Amendment) (England) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/335",
+   "date": "2026-03-24T16:13:23.894Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "The Terrorism (Protection of Premises) Act 2025 (Commencement No. 1) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/320",
+   "date": "2026-03-19T15:52:32.629Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "security"
+   ]
+  },
+  {
+   "title": "The Health and Safety at Work etc. Act 1974 (Application outside Great Britain) (Variation) Order 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/184",
+   "date": "2026-03-11T15:52:37.649Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "health-safety"
+   ]
+  },
+  {
+   "title": "Qualifications to work with F gas",
+   "summary": "The qualifications you need to work with fluorinated gas (F gas) and the organisations that offer them.",
+   "url": "https://www.gov.uk/guidance/qualifications-required-to-work-on-equipment-containing-f-gas",
+   "date": "2026-03-03T16:40:05.000Z",
+   "source": "GOV.UK",
+   "kind": "Guidance",
+   "sections": [
+    "electrical-gas"
+   ]
+  },
+  {
+   "title": "Environment Agency charge proposals for simpler recycling",
+   "summary": "We want your views on proposed new hourly rates for businesses or occupiers of relevant non-domestic premises that are not complying with the requirements of simpler recycling: workplace recycling in England.",
+   "url": "https://www.gov.uk/government/consultations/environment-agency-charge-proposals-for-simpler-recycling",
+   "date": "2026-02-03T09:30:08.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "soft-fm"
+   ]
+  },
+  {
+   "title": "The Building Safety Regulator (Establishment of New Body and Transfer of Functions etc.) Regulations 2026",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/uksi/2026/20",
+   "date": "2026-01-12T11:53:24.631Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "The Energy Performance of Buildings (Scotland) Regulations 2025",
+   "summary": "",
+   "url": "https://www.legislation.gov.uk/id/ssi/2025/417",
+   "date": "2025-12-23T03:00:32.159Z",
+   "source": "legislation.gov.uk",
+   "kind": "Law",
+   "sections": [
+    "environment"
+   ],
+   "scotland": true
+  }
+ ],
+ "changed": {}
+}
