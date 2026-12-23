@@ -1,20 +1,20 @@
 {
- "checkedAt": "2026-12-22T22:07:51.767Z",
+ "checkedAt": "2026-12-23T06:04:17.532Z",
  "sources": [
   {
    "name": "GOV.UK",
    "ok": true,
-   "at": "2026-12-22T22:07:51.767Z"
+   "at": "2026-12-23T06:04:17.532Z"
   },
   {
    "name": "HSE",
    "ok": true,
-   "at": "2026-12-22T22:07:51.767Z"
+   "at": "2026-12-23T06:04:17.532Z"
   },
   {
    "name": "legislation.gov.uk",
    "ok": true,
-   "at": "2026-12-22T22:07:51.767Z"
+   "at": "2026-12-23T06:04:17.532Z"
   }
  ],
  "items": [
@@ -735,18 +735,6 @@
    "sections": [
     "building-safety"
    ]
-  },
-  {
-   "title": "The Energy Performance of Buildings (Scotland) Regulations 2025",
-   "summary": "",
-   "url": "https://www.legislation.gov.uk/id/ssi/2025/417",
-   "date": "2025-12-23T03:00:32.159Z",
-   "source": "legislation.gov.uk",
-   "kind": "Law",
-   "sections": [
-    "environment"
-   ],
-   "scotland": true
   }
  ],
  "changed": {}
