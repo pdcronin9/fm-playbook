@@ -1,23 +1,45 @@
 {
- "checkedAt": "2026-12-23T06:04:17.532Z",
+ "checkedAt": "2026-12-24T06:06:59.791Z",
  "sources": [
   {
    "name": "GOV.UK",
    "ok": true,
-   "at": "2026-12-23T06:04:17.532Z"
+   "at": "2026-12-24T06:06:59.791Z"
   },
   {
    "name": "HSE",
    "ok": true,
-   "at": "2026-12-23T06:04:17.532Z"
+   "at": "2026-12-24T06:06:59.791Z"
   },
   {
    "name": "legislation.gov.uk",
    "ok": true,
-   "at": "2026-12-23T06:04:17.532Z"
+   "at": "2026-12-24T06:06:59.791Z"
   }
  ],
  "items": [
+  {
+   "title": "Independent review of the building safety regulatory regime: call for evidence",
+   "summary": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
+   "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+   "date": "2026-12-23T14:37:35.000Z",
+   "source": "GOV.UK",
+   "kind": "Consultation",
+   "sections": [
+    "building-safety"
+   ]
+  },
+  {
+   "title": "United Utilities fined £600,000 after man fell into storage tank and raised alarm with smart watch",
+   "summary": "Wayne Tideswell, 62, fell approximately 13 feet through defective grate into empty storage tank Despite his injuries he managed to raise alarm using his smart watch HSE investigation found that United Utilities failed to act despite knowing about the…",
+   "url": "https://press.hse.gov.uk/2026/12/23/united-utilities-fined-600000-after-man-fell-into-storage-tank-and-raised-alarm-with-smart-watch/",
+   "date": "2026-12-23T13:32:49.000Z",
+   "source": "HSE",
+   "kind": "Enforcement",
+   "sections": [
+    "health-safety"
+   ]
+  },
   {
    "title": "Lancashire County Council fined after tipper truck overturns and kills driver",
    "summary": "Lancashire County Council fined £120,000 after a tipper truck driver suffered fatal injuries Workplace transport remains one of the leading causes of fatal injuries at work Lancashire County Council pleaded guilty to breaching Sections 2(1) and 3(1) of the…",
