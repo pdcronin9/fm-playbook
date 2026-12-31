@@ -1,23 +1,34 @@
 {
- "checkedAt": "2026-12-30T06:08:33.450Z",
+ "checkedAt": "2026-12-31T06:10:01.281Z",
  "sources": [
   {
    "name": "GOV.UK",
    "ok": true,
-   "at": "2026-12-30T06:08:33.450Z"
+   "at": "2026-12-31T06:10:01.281Z"
   },
   {
    "name": "HSE",
    "ok": true,
-   "at": "2026-12-30T06:08:33.450Z"
+   "at": "2026-12-31T06:10:01.281Z"
   },
   {
    "name": "legislation.gov.uk",
    "ok": true,
-   "at": "2026-12-30T06:08:33.450Z"
+   "at": "2026-12-31T06:10:01.281Z"
   }
  ],
  "items": [
+  {
+   "title": "Lodge Tyre Company Ltd v L Edwards (HM's Inspector Of Health And Safety Executive): 6004683/2026",
+   "summary": "Employment Tribunal decision.",
+   "url": "https://www.gov.uk/employment-tribunal-decisions/lodge-tyre-company-ltd-v-lydia-edwards-hms-inspector-of-health-and-safety-executive-6004683-slash-2026",
+   "date": "2026-12-30T09:53:47.000Z",
+   "source": "GOV.UK",
+   "kind": "News",
+   "sections": [
+    "health-safety"
+   ]
+  },
   {
    "title": "Design and building work: meeting building requirements",
    "summary": "The duties and competence requirements for building regulations that clients, designers and contractors must meet.",
